@@ -1,0 +1,8 @@
+[
+{ "nome": "Arroz", "estoque": 20 },
+{ "nome": "Feijão", "estoque": 15 },
+{ "nome": "Leite", "estoque": 30 },
+{ "nome": "Café", "estoque": 10 },
+{ "nome": "Açúcar", "estoque": 25 }
+]
+

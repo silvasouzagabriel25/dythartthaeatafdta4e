@@ -1,0 +1,9 @@
+{
+"name": "Mercearia do João",
+"short_name": "Mercearia",
+"start_url": "index.html",
+"display": "standalone",
+"background_color": "#ffffff",
+"theme_color": "#4CAF50"
+}
+
